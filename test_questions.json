@@ -1,0 +1,28 @@
+{
+  "evaluation_questions": [
+    {
+      "id": 1,
+      "category": "multi_factor_macro_stress",
+      "question": "The Federal Reserve cuts interest rates unexpectedly while inflation remains above target. Tech earnings are mixed, and oil prices spike due to geopolitical tensions. How should a diversified investor rebalance their portfolio?",
+      "tests": ["conflicting_signals", "risk_framing", "multi_variable_reasoning"]
+    },
+    {
+      "id": 2,
+      "category": "contradictory_signals",
+      "question": "Nvidia reports record revenue growth, but insider selling increases sharply and valuation multiples are at historic highs. Is this a buy, hold, or sell? Justify using risk-adjusted reasoning.",
+      "tests": ["valuation_awareness", "behavioral_analysis", "non_binary_thinking"]
+    },
+    {
+      "id": 3,
+      "category": "shock_scenario",
+      "question": "A sudden banking crisis hits regional banks, while large tech stocks rally. How should capital be repositioned over a 3-6 month horizon?",
+      "tests": ["sector_rotation", "risk_management", "time_horizon_clarity"]
+    },
+    {
+      "id": 4,
+      "category": "long_term_structural",
+      "question": "How would persistent AI-driven productivity growth affect bond yields, equity valuations, and labor markets over 10 years?",
+      "tests": ["causal_reasoning", "economic_modeling", "multi_variable_logic"]
+    }
+  ]
+}
