@@ -3,13 +3,13 @@
 ```
 market-agent/
 │
-├── 📄 README.md                    # Main documentation
-├── 📄 QUICKSTART.md                # 5-minute setup guide
-├── 📄 ARCHITECTURE.md              # Deep technical dive
-├── 📄 SYSTEM_FLOW.md               # Visual flow diagrams
-├── 📄 WHY_THIS_WORKS.md            # Why this beats fine-tuning
-├── 📄 IMPLEMENTATION_SUMMARY.md    # What was built
-├── 📄 PROJECT_STRUCTURE.md         # This file
+├──  README.md                    # Main documentation
+├──  QUICKSTART.md                # 5-minute setup guide
+├──  ARCHITECTURE.md              # Deep technical dive
+├──  SYSTEM_FLOW.md               # Visual flow diagrams
+├──  WHY_THIS_WORKS.md            # Why this beats fine-tuning
+├──  IMPLEMENTATION_SUMMARY.md    # What was built
+├──  PROJECT_STRUCTURE.md         # This file
 │
 ├── config.py                    # Configuration
 ├──  .env                         # API keys
