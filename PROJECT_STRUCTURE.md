@@ -1,4 +1,4 @@
-# 📁 Project Structure
+#  Project Structure
 
 ```
 market-agent/
@@ -11,34 +11,34 @@ market-agent/
 ├── 📄 IMPLEMENTATION_SUMMARY.md    # What was built
 ├── 📄 PROJECT_STRUCTURE.md         # This file
 │
-├── 🔧 config.py                    # Configuration
-├── 🔧 .env                         # API keys
-├── 📦 requirements.txt             # Dependencies
+├── config.py                    # Configuration
+├──  .env                         # API keys
+├──  requirements.txt             # Dependencies
 │
-├── 🚀 main.py                      # Entry point (interactive + eval mode)
-├── 🧪 evaluate.py                  # Evaluation runner
-├── 🎯 demo_improvement.py          # Self-correction demo
-├── 📋 test_questions.json          # Evaluation-grade test suite
+├──  main.py                      # Entry point (interactive + eval mode)
+├──  evaluate.py                  # Evaluation runner
+├──  demo_improvement.py          # Self-correction demo
+├──  test_questions.json          # Evaluation-grade test suite
 │
-├── 🤖 agents/                      # Agent implementations
+├──  agents/                      # Agent implementations
 │   ├── __init.py
 │   ├── researcher.py               # Market research (enhanced)
 │   ├── analyst.py                  # Risk analysis (enhanced)
 │   ├── trader.py                   # Decision making (enhanced)
-│   └── critic.py                   # ⭐ Evaluation agent (NEW)
+│   └── critic.py                   #  Evaluation agent (NEW)
 │
-├── 🧠 memory/                      # ⭐ Feedback system (NEW)
+├──  memory/                      #  Feedback system (NEW)
 │   ├── __init__.py
 │   ├── feedback_manager.py         # Manages learning
 │   └── error_log.json              # Failure database
 │
-├── 📚 rag/                         # Retrieval system
+├──  rag/                         # Retrieval system
 │   ├── __init.py
 │   ├── vector_store.py             # Vector database
 │   ├── retriever.py                # Document retrieval
 │   └── market_history.json         # Historical data
 │
-└── 🔄 workflow/                    # Orchestration
+└──  workflow/                    # Orchestration
     ├── __init.py
     └── graph.py                    # Enhanced with critic + retry
 ```
@@ -69,9 +69,9 @@ market-agent/
 - **researcher.py**: Market research with adaptive prompts
 - **analyst.py**: Risk analysis with adaptive prompts
 - **trader.py**: Decision making with adaptive prompts
-- **critic.py**: ⭐ NEW - Evaluates decisions (1-10 score)
+- **critic.py**:  NEW - Evaluates decisions (1-10 score)
 
-### Memory System (3 files) ⭐ NEW
+### Memory System (3 files)  NEW
 - **feedback_manager.py**: Manages error logs and learning
 - **error_log.json**: Stores failures and weaknesses
 - **__init__.py**: Package initialization
@@ -165,11 +165,11 @@ Documentation: ~2000 lines
 ## Removed Files
 
 Cleaned up unused agents:
-- ❌ `agents/data_agent.py`
-- ❌ `agents/fact_check_agent.py`
-- ❌ `agents/fundamental_agent.py`
-- ❌ `agents/strategy_agent.py`
-- ❌ `agents/technical_agent.py`
+-  `agents/data_agent.py`
+-  `agents/fact_check_agent.py`
+-  `agents/fundamental_agent.py`
+-  `agents/strategy_agent.py`
+-  `agents/technical_agent.py`
 
 ## Dependencies
 
@@ -257,4 +257,4 @@ result = run_workflow(
 
 **Total Implementation: 25 files, ~800 lines of code, ~2000 lines of documentation**
 
-**Result: Production-grade self-correcting agent that improves without fine-tuning** 🔥
+**Result: Production-grade self-correcting agent that improves without fine-tuning** 

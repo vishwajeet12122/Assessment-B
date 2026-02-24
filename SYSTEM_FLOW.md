@@ -1,4 +1,4 @@
-# 🔥 System Flow Diagram
+#  System Flow Diagram
 
 ## Complete Architecture
 
@@ -112,8 +112,8 @@ EVALUATION:
               "Good risk awareness, minor: no sector rotation plan"
 
 OUTPUT:
-  ✅ Decision accepted
-  📊 Feedback stored for future improvement
+   Decision accepted
+   Feedback stored for future improvement
 ```
 
 ## Feedback Loop
@@ -121,8 +121,8 @@ OUTPUT:
 ```
 Run 1: Score 4/10 → Log: "Missed valuation risk"
 Run 2: Score 6/10 → Log: "Ignored macro conditions"
-Run 3: Score 8/10 → Adaptive prompt working ✅
-Run 4: Score 9/10 → System improving 🔥
+Run 3: Score 8/10 → Adaptive prompt working 
+Run 4: Score 9/10 → System improving 
 ```
 
 ## Key Components

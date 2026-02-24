@@ -53,7 +53,6 @@ Format as JSON:
         response = self.model.generate_content(prompt)
         
         try:
-            # Extract JSON from response
             text = response.text.strip()
             if "```json" in text:
                 text = text.split("```json")[1].split("```")[0].strip()

@@ -1,4 +1,4 @@
-# 🔥 Self-Correcting Market Agent
+#  Self-Correcting Market Agent
 
 A production-grade multi-agent system for market analysis that **improves itself without fine-tuning**.
 
@@ -8,7 +8,7 @@ Traditional agents fail and stay dumb. This one **learns from mistakes**.
 
 ```
 Run 1: Score 4/10 → "Missed valuation risk"
-Run 2: Score 8/10 → System learned ✅
+Run 2: Score 8/10 → System learned 
 ```
 
 No fine-tuning. No training data. Just intelligent architecture.
@@ -106,19 +106,19 @@ main.py                 # Entry point
 ## Example Output
 
 ```
-📊 RESEARCH
+ RESEARCH
 Conflicting signals: Fed rate cuts suggest economic concern,
 but inflation persistence indicates overheating...
 
-📈 ANALYSIS
+ ANALYSIS
 Risk-adjusted view: Stagflation scenario possible.
 Valuation multiples at historic highs create downside risk...
 
-💰 DECISION
+ DECISION
 HOLD with 30% cash position. Wait for macro clarity.
 Exit if inflation exceeds 4% or earnings disappoint.
 
-🎯 CRITIC EVALUATION
+ CRITIC EVALUATION
 Score: 8/10
 Summary: Strong risk awareness and time horizon clarity.
 Minor: Could elaborate on sector rotation strategy.
@@ -214,4 +214,4 @@ Inspired by production systems at OpenAI, Anthropic, and Google that use sophist
 
 **Ready to test?** Run `python main.py --evaluate` and watch it learn.
 
-🔥 **This is how you build production LLM systems.**
+ **This is how you build production LLM systems.**

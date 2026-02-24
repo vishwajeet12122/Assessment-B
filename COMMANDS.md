@@ -1,4 +1,4 @@
-# 🚀 Command Reference
+#  Command Reference
 
 Quick reference for all available commands and usage patterns.
 
@@ -9,7 +9,7 @@ Quick reference for all available commands and usage patterns.
 pip install -r requirements.txt
 
 # Verify installation
-python -c "import langchain; import google.generativeai; print('✅ All dependencies installed')"
+python -c "import langchain; import google.generativeai; print(' All dependencies installed')"
 ```
 
 ## Configuration

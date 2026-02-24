@@ -14,11 +14,11 @@ def run_evaluation():
     questions = data['evaluation_questions']
     results = []
     
-    print("🔥 EVALUATION MODE - Testing Market Agent\n")
+    print(" EVALUATION MODE - Testing Market Agent\n")
     print("=" * 80)
     
     for q in questions:
-        print(f"\n📋 Question {q['id']}: {q['category']}")
+        print(f"\n Question {q['id']}: {q['category']}")
         print(f"Tests: {', '.join(q['tests'])}")
         print(f"\nQuery: {q['question']}\n")
         print("-" * 80)
@@ -29,16 +29,16 @@ def run_evaluation():
         evaluation = state.get('evaluation', {})
         score = evaluation.get('score', 0)
         
-        print(f"\n✅ CRITIC SCORE: {score}/10")
+        print(f"\n CRITIC SCORE: {score}/10")
         print(f"Summary: {evaluation.get('summary', 'N/A')}")
         
         if evaluation.get('weaknesses'):
-            print("\n⚠️ Weaknesses:")
+            print("\n Weaknesses:")
             for w in evaluation['weaknesses']:
                 print(f"  - {w}")
         
         if evaluation.get('recommendations'):
-            print("\n💡 Recommendations:")
+            print("\n Recommendations:")
             for r in evaluation['recommendations']:
                 print(f"  - {r}")
         
@@ -53,11 +53,11 @@ def run_evaluation():
     
     # Summary
     avg_score = sum(r['score'] for r in results) / len(results)
-    print(f"\n📊 OVERALL AVERAGE SCORE: {avg_score:.1f}/10")
+    print(f"\n OVERALL AVERAGE SCORE: {avg_score:.1f}/10")
     
     passed = sum(1 for r in results if r['score'] >= 7)
-    print(f"✅ Passed (≥7): {passed}/{len(results)}")
-    print(f"❌ Failed (<7): {len(results) - passed}/{len(results)}")
+    print(f"Passed (≥7): {passed}/{len(results)}")
+    print(f" Failed (<7): {len(results) - passed}/{len(results)}")
     
     # Save results
     with open('evaluation_results.json', 'w') as f:
@@ -66,7 +66,7 @@ def run_evaluation():
             'results': results
         }, f, indent=2)
     
-    print("\n💾 Results saved to evaluation_results.json")
+    print("\n Results saved to evaluation_results.json")
     
     # Show common weaknesses
     feedback_manager = FeedbackManager()

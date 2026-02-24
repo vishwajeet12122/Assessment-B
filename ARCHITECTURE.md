@@ -1,4 +1,4 @@
-# 🔥 Self-Correcting Market Agent Architecture
+#  Self-Correcting Market Agent Architecture
 
 ## Overview
 This system implements a **self-improving** market analysis agent using:
